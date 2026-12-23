@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Vedant Chadha👋
 
 **AI Systems & Backend Engineer · First-Principles Builder**
 
