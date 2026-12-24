@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Vedant Chadha👋
+# Hi, I'm Vedant Chadha 👋
 
 **AI Systems & Backend Engineer · First-Principles Builder**
 
@@ -18,9 +18,9 @@
 
 I build **bottom-up**. Before reaching for high-level abstractions, I implement core mechanics from scratch—whether that means writing a custom LLM tokenizer in pure Python, simulating cloud load balancers with Nginx and Docker, or modeling clean Low-Level Design (LLD) architectures.
 
-* 🔭 **Currently Building:** Multi-agent AI pipelines, proof-of-work recruitment tooling (**Hyrexa AI**), and native Android fintech (**BillionBuilt**).
-* 📚 **Weekly Habit:** Deep-reading AI, interpretability, and distributed systems research papers.
-* 🐧 **Daily Driver:** Pop!_OS Linux · Neovim / Antigravity / Cursor · `uv` & `ruff`.
+- 🔭 **Currently Building:** Multi-agent AI pipelines, proof-of-work recruitment tooling (**Hyrexa AI**), and native Android fintech (**BillionBuilt**).
+- 📚 **Weekly Habit:** Deep-reading AI, interpretability, and distributed systems research papers.
+- 🐧 **Daily Driver:** Pop!_OS Linux · Neovim / Antigravity / Cursor · `uv` & `ruff`.
 
 ---
 
@@ -38,15 +38,15 @@ I build **bottom-up**. Before reaching for high-level abstractions, I implement 
 ### 🛠️ Technical Capabilities
 
 **AI, LLMs & Agentic Engineering**
-* Orchestrating multi-step agentic workflows, RAG pipelines, and tool-use architectures with **LangChain**, **LangGraph**, **Ollama**, **Google Gemini**, and **OpenAI APIs**.
-* Designing deterministic guardrails, structured outputs (**Pydantic**), and local-first inference pipelines.
+- Orchestrating multi-step agentic workflows, RAG pipelines, and tool-use architectures with **LangChain**, **LangGraph**, **Ollama**, **Google Gemini**, and **OpenAI APIs**.
+- Designing deterministic guardrails, structured outputs (**Pydantic**), and local-first inference pipelines.
 
 **Backend, Cloud & Distributed Systems**
-* Building high-throughput APIs and containerized microservices with **FastAPI**, **Flask**, **PostgreSQL**, **MongoDB**, and **Redis**.
-* Packaging, routing, and automating deployments via **Docker**, **Docker Compose**, **Kubernetes**, **Nginx**, **Jenkins**, and **AWS** (Bedrock, Lambda, S3, EBS).
+- Building high-throughput APIs and containerized microservices with **FastAPI**, **Flask**, **PostgreSQL**, **MongoDB**, and **Redis**.
+- Packaging, routing, and automating deployments via **Docker**, **Docker Compose**, **Kubernetes**, **Nginx**, **Jenkins**, and **AWS** (Bedrock, Lambda, S3, EBS).
 
 **Mobile & Product Engineering**
-* Shipping native Android applications using **Kotlin**, **Jetpack Compose**, **Material 3**, **Coroutines**, **Hilt/Dagger**, and **Firebase**.
+- Shipping native Android applications using **Kotlin**, **Jetpack Compose**, **Material 3**, **Coroutines**, **Hilt/Dagger**, and **Firebase**.
 
 <div align="center">
 
@@ -61,6 +61,16 @@ I build **bottom-up**. Before reaching for high-level abstractions, I implement 
 ### 📊 GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AiDisUpTorr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AiDisUpTorr&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=AiDisUpTorr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AiDisUpTorr&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AiDisUpTorr/AiDisUpTorr/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AiDisUpTorr/AiDisUpTorr/output/github-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/AiDisUpTorr/AiDisUpTorr/output/github-snake-dark.svg" width="100%" />
+  </picture>
 </div>
