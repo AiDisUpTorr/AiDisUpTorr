@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 396" width="960" height="396" role="img">
+  <defs>
+    <clipPath id="cp-cap-dark">
+      <rect x="10" y="10" width="940" height="376" rx="22" ry="22"/>
+    </clipPath>
+    <linearGradient id="bg-cap-dark" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#05070e"/><stop offset="46%" stop-color="#0b1020"/><stop offset="100%" stop-color="#130f24"/></linearGradient>
+    <linearGradient id="gl-cap-dark" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.12"/><stop offset="35%" stop-color="#e2e8f0" stop-opacity="0.045"/><stop offset="72%" stop-color="#94a3b8" stop-opacity="0.025"/><stop offset="100%" stop-color="#c4b5fd" stop-opacity="0.075"/></linearGradient>
+    <linearGradient id="sb-cap-dark" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.095"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0.028"/></linearGradient>
+    <linearGradient id="bd-cap-dark" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/><stop offset="28%" stop-color="#e6c888" stop-opacity="0.34"/><stop offset="62%" stop-color="#94a3b8" stop-opacity="0.22"/><stop offset="84%" stop-color="#38bdf8" stop-opacity="0.34"/><stop offset="100%" stop-color="#c4b5fd" stop-opacity="0.48"/></linearGradient>
+    <linearGradient id="rm-cap-dark" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/><stop offset="25%" stop-color="#f0dfc0" stop-opacity="0.14"/><stop offset="70%" stop-color="#ffffff" stop-opacity="0.04"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0.01"/></linearGradient>
+    <radialGradient id="o1-cap-dark" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#22d3ee" stop-opacity="0.300"/><stop offset="28%" stop-color="#22d3ee" stop-opacity="0.186"/><stop offset="56%" stop-color="#22d3ee" stop-opacity="0.075"/><stop offset="82%" stop-color="#22d3ee" stop-opacity="0.018"/><stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o2-cap-dark" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#a855f7" stop-opacity="0.300"/><stop offset="28%" stop-color="#a855f7" stop-opacity="0.186"/><stop offset="56%" stop-color="#a855f7" stop-opacity="0.075"/><stop offset="82%" stop-color="#a855f7" stop-opacity="0.018"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o3-cap-dark" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#e6c888" stop-opacity="0.210"/><stop offset="28%" stop-color="#e6c888" stop-opacity="0.130"/><stop offset="56%" stop-color="#e6c888" stop-opacity="0.052"/><stop offset="82%" stop-color="#e6c888" stop-opacity="0.013"/><stop offset="100%" stop-color="#e6c888" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o4-cap-dark" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#3b82f6" stop-opacity="0.240"/><stop offset="28%" stop-color="#3b82f6" stop-opacity="0.149"/><stop offset="56%" stop-color="#3b82f6" stop-opacity="0.060"/><stop offset="82%" stop-color="#3b82f6" stop-opacity="0.014"/><stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+    <pattern id="mesh-cap-dark" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="0.9" fill="#cbd5e1" fill-opacity="0.055"/></pattern>
+    <style>
+      @keyframes da-cap-dark {
+        0%   { transform: translate(0px, 0px) scale(1); }
+        100% { transform: translate(52px, 27px) scale(1.10); }
+      }
+      @keyframes db-cap-dark {
+        0%   { transform: translate(0px, 0px) scale(1); }
+        100% { transform: translate(-57px, -23px) scale(1.08); }
+      }
+      @keyframes bp-cap-dark {
+        0%   { stroke-opacity: 0.72; }
+        100% { stroke-opacity: 1.0; }
+      }
+      .o1-cap-dark { animation: da-cap-dark 11s ease-in-out infinite alternate; }
+      .o2-cap-dark { animation: db-cap-dark 13s ease-in-out infinite alternate; }
+      .gc-cap-dark { animation: bp-cap-dark 6.5s ease-in-out infinite alternate; }
+    </style>
+  </defs>
+
+  <rect x="11" y="14" width="938" height="376" rx="22" ry="22" fill="#000208" opacity="0.42"/>
+  <rect x="10" y="10" width="940" height="376" rx="22" ry="22" fill="url(#bg-cap-dark)"/>
+
+  <g clip-path="url(#cp-cap-dark)">
+    <circle class="o1-cap-dark" cx="153" cy="95" r="258" fill="url(#o1-cap-dark)"/>
+    <circle class="o2-cap-dark" cx="816" cy="300" r="294" fill="url(#o2-cap-dark)"/>
+    <circle cx="480" cy="31" r="222" fill="url(#o3-cap-dark)"/>
+    <circle cx="432" cy="380" r="240" fill="url(#o4-cap-dark)"/>
+    <rect x="10" y="10" width="940" height="376" fill="url(#mesh-cap-dark)"/>
+    <rect class="gc-cap-dark" x="10" y="10" width="940" height="376" rx="22" ry="22" fill="url(#gl-cap-dark)" stroke="url(#bd-cap-dark)" stroke-width="1.35"/>
+    <rect x="11.5" y="11.5" width="937" height="373" rx="20.5" ry="20.5" fill="none" stroke="url(#rm-cap-dark)" stroke-width="0.9"/>
+    <rect x="28" y="26" width="904" height="121.5" rx="15" fill="url(#sb-cap-dark)" stroke="rgba(255,255,255,0.13)" stroke-width="1"/>
+    <rect x="28" y="39" width="3.5" height="95.5" rx="1.75" fill="#38bdf8"/>
+    <circle cx="52" cy="49" r="11" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.22)" stroke-width="0.8"/>
+    <g transform="translate(44, 41)" stroke="#38bdf8" fill="none" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="11" height="9" rx="2"/><circle cx="6" cy="8.5" r="1"/><circle cx="10" cy="8.5" r="1"/><line x1="8" y1="4" x2="8" y2="1.5"/></g>
+    <text x="72" y="54" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#f1f5ff">AI, LLMs &amp; Agentic Engineering</text>
+    <circle cx="52" cy="73" r="2.2" fill="#38bdf8"/>
+    <text x="64" y="77" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#c3cde2">Orchestrating multi-step agentic workflows, RAG pipelines, and tool-use architectures with LangChain, LangGraph, Ollama, Google Gemini,</text>
+    <text x="64" y="96.5" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#c3cde2">and OpenAI APIs.</text>
+    <circle cx="52" cy="117.0" r="2.2" fill="#38bdf8"/>
+    <text x="64" y="121.0" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#c3cde2">Designing deterministic guardrails, structured outputs (Pydantic), and local-first inference pipelines.</text>
+    <rect x="28" y="159.5" width="904" height="121.5" rx="15" fill="url(#sb-cap-dark)" stroke="rgba(255,255,255,0.13)" stroke-width="1"/>
+    <rect x="28" y="172.5" width="3.5" height="95.5" rx="1.75" fill="#e6c888"/>
+    <circle cx="52" cy="182.5" r="11" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.22)" stroke-width="0.8"/>
+    <g transform="translate(44, 174.5)" stroke="#e6c888" fill="none" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="12" height="4.5" rx="1"/><rect x="2" y="9.5" width="12" height="4.5" rx="1"/><circle cx="4.8" cy="4.2" r="0.6" fill="#e6c888"/><circle cx="4.8" cy="11.7" r="0.6" fill="#e6c888"/></g>
+    <text x="72" y="187.5" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#f1f5ff">Backend, Cloud &amp; Distributed Systems</text>
+    <circle cx="52" cy="206.5" r="2.2" fill="#e6c888"/>
+    <text x="64" y="210.5" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#c3cde2">Building high-throughput APIs and containerized microservices with FastAPI, Flask, PostgreSQL, MongoDB, and Redis.</text>
+    <circle cx="52" cy="231.0" r="2.2" fill="#e6c888"/>
+    <text x="64" y="235.0" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#c3cde2">Packaging, routing, and automating deployments via Docker, Docker Compose, Kubernetes, Nginx, Jenkins, and AWS (Bedrock, Lambda, S3,</text>
+    <text x="64" y="254.5" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#c3cde2">EBS).</text>
+    <rect x="28" y="293.0" width="904" height="77.5" rx="15" fill="url(#sb-cap-dark)" stroke="rgba(255,255,255,0.13)" stroke-width="1"/>
+    <rect x="28" y="306.0" width="3.5" height="51.5" rx="1.75" fill="#c4b5fd"/>
+    <circle cx="52" cy="316.0" r="11" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.22)" stroke-width="0.8"/>
+    <g transform="translate(44, 308.0)" stroke="#c4b5fd" fill="none" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="1.5" width="8" height="13" rx="1.8"/><line x1="6.8" y1="12.2" x2="9.2" y2="12.2"/></g>
+    <text x="72" y="321.0" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#f1f5ff">Mobile &amp; Product Engineering</text>
+    <circle cx="52" cy="340.0" r="2.2" fill="#c4b5fd"/>
+    <text x="64" y="344.0" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#c3cde2">Shipping native Android applications using Kotlin, Jetpack Compose, Material 3, Coroutines, Hilt/Dagger, and Firebase.</text>
+    
+  </g>
+</svg>

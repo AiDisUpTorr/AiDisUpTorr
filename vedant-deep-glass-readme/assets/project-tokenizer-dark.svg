@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 472 224" width="472" height="224" role="img">
+  <defs>
+    <clipPath id="cp-proj-tokenizer-dark">
+      <rect x="8" y="8" width="456" height="208" rx="20" ry="20"/>
+    </clipPath>
+    <linearGradient id="bg-proj-tokenizer-dark" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#05070e"/><stop offset="46%" stop-color="#0b1020"/><stop offset="100%" stop-color="#130f24"/></linearGradient>
+    <linearGradient id="gl-proj-tokenizer-dark" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.12"/><stop offset="35%" stop-color="#e2e8f0" stop-opacity="0.045"/><stop offset="72%" stop-color="#94a3b8" stop-opacity="0.025"/><stop offset="100%" stop-color="#c4b5fd" stop-opacity="0.075"/></linearGradient>
+    <linearGradient id="sb-proj-tokenizer-dark" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.095"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0.028"/></linearGradient>
+    <linearGradient id="bd-proj-tokenizer-dark" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/><stop offset="28%" stop-color="#e6c888" stop-opacity="0.34"/><stop offset="62%" stop-color="#94a3b8" stop-opacity="0.22"/><stop offset="84%" stop-color="#38bdf8" stop-opacity="0.34"/><stop offset="100%" stop-color="#c4b5fd" stop-opacity="0.48"/></linearGradient>
+    <linearGradient id="rm-proj-tokenizer-dark" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/><stop offset="25%" stop-color="#f0dfc0" stop-opacity="0.14"/><stop offset="70%" stop-color="#ffffff" stop-opacity="0.04"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0.01"/></linearGradient>
+    <radialGradient id="o1-proj-tokenizer-dark" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#22d3ee" stop-opacity="0.300"/><stop offset="28%" stop-color="#22d3ee" stop-opacity="0.186"/><stop offset="56%" stop-color="#22d3ee" stop-opacity="0.075"/><stop offset="82%" stop-color="#22d3ee" stop-opacity="0.018"/><stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o2-proj-tokenizer-dark" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#a855f7" stop-opacity="0.300"/><stop offset="28%" stop-color="#a855f7" stop-opacity="0.186"/><stop offset="56%" stop-color="#a855f7" stop-opacity="0.075"/><stop offset="82%" stop-color="#a855f7" stop-opacity="0.018"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o3-proj-tokenizer-dark" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#e6c888" stop-opacity="0.210"/><stop offset="28%" stop-color="#e6c888" stop-opacity="0.130"/><stop offset="56%" stop-color="#e6c888" stop-opacity="0.052"/><stop offset="82%" stop-color="#e6c888" stop-opacity="0.013"/><stop offset="100%" stop-color="#e6c888" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o4-proj-tokenizer-dark" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#3b82f6" stop-opacity="0.240"/><stop offset="28%" stop-color="#3b82f6" stop-opacity="0.149"/><stop offset="56%" stop-color="#3b82f6" stop-opacity="0.060"/><stop offset="82%" stop-color="#3b82f6" stop-opacity="0.014"/><stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+    <pattern id="mesh-proj-tokenizer-dark" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="0.9" fill="#cbd5e1" fill-opacity="0.055"/></pattern>
+    <style>
+      @keyframes da-proj-tokenizer-dark {
+        0%   { transform: translate(0px, 0px) scale(1); }
+        100% { transform: translate(25px, 15px) scale(1.10); }
+      }
+      @keyframes db-proj-tokenizer-dark {
+        0%   { transform: translate(0px, 0px) scale(1); }
+        100% { transform: translate(-28px, -13px) scale(1.08); }
+      }
+      @keyframes bp-proj-tokenizer-dark {
+        0%   { stroke-opacity: 0.72; }
+        100% { stroke-opacity: 1.0; }
+      }
+      .o1-proj-tokenizer-dark { animation: da-proj-tokenizer-dark 11s ease-in-out infinite alternate; }
+      .o2-proj-tokenizer-dark { animation: db-proj-tokenizer-dark 13s ease-in-out infinite alternate; }
+      .gc-proj-tokenizer-dark { animation: bp-proj-tokenizer-dark 6.5s ease-in-out infinite alternate; }
+    </style>
+  </defs>
+
+  <rect x="9" y="12" width="454" height="208" rx="20" ry="20" fill="#000208" opacity="0.42"/>
+  <rect x="8" y="8" width="456" height="208" rx="20" ry="20" fill="url(#bg-proj-tokenizer-dark)"/>
+
+  <g clip-path="url(#cp-proj-tokenizer-dark)">
+    <circle class="o1-proj-tokenizer-dark" cx="75" cy="53" r="141" fill="url(#o1-proj-tokenizer-dark)"/>
+    <circle class="o2-proj-tokenizer-dark" cx="401" cy="170" r="161" fill="url(#o2-proj-tokenizer-dark)"/>
+    <circle cx="236" cy="17" r="122" fill="url(#o3-proj-tokenizer-dark)"/>
+    <circle cx="212" cy="215" r="132" fill="url(#o4-proj-tokenizer-dark)"/>
+    <rect x="8" y="8" width="456" height="208" fill="url(#mesh-proj-tokenizer-dark)"/>
+    <rect class="gc-proj-tokenizer-dark" x="8" y="8" width="456" height="208" rx="20" ry="20" fill="url(#gl-proj-tokenizer-dark)" stroke="url(#bd-proj-tokenizer-dark)" stroke-width="1.35"/>
+    <rect x="9.5" y="9.5" width="453" height="205" rx="18.5" ry="18.5" fill="none" stroke="url(#rm-proj-tokenizer-dark)" stroke-width="0.9"/>
+    
+        <rect x="8" y="8" width="456" height="58" fill="rgba(255,255,255,0.04)"/>
+        <line x1="8" y1="66" x2="464" y2="66" stroke="rgba(255,255,255,0.13)" stroke-width="1"/>
+        <g transform="translate(32, 28)" stroke="#38bdf8" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 2.5A1.5 1.5 0 0 1 3.5 1h9A1.5 1.5 0 0 1 14 2.5v11a.5.5 0 0 1-.8.4L8 10.6l-5.2 3.3a.5.5 0 0 1-.8-.4z"/>
+        </g>
+        <text x="56" y="42.5" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18.2" font-weight="700" fill="#f1f5ff">Custom LLM Tokenizer</text>
+        <circle cx="432" cy="36.5" r="4" fill="#38bdf8" fill-opacity="0.72"/>
+        <rect x="8" y="20" width="3.5" height="34" rx="1.75" fill="#38bdf8"/>
+        <text x="32" y="98.0" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#c3cde2">From-scratch text encoder/decoder tokenizer implemented in Python</text>
+    <text x="32" y="117.5" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#c3cde2">to dissect subword tokenization and LLM preprocessing internals.</text>
+        <line x1="32" y1="160" x2="440" y2="160" stroke="rgba(255,255,255,0.13)" stroke-width="0.9" stroke-dasharray="3,4"/>
+        <rect x="32.0" y="174.0" width="65.0" height="24" rx="12" ry="12" fill="rgba(15,23,42,0.52)" stroke="rgba(255,255,255,0.18)" stroke-width="0.95"/><circle cx="43.5" cy="186.0" r="3.1" fill="#38bdf8"/><text x="51.5" y="189.6" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.3" font-weight="500" fill="#e2e8f0">Python</text>
+        
+    
+  </g>
+</svg>
