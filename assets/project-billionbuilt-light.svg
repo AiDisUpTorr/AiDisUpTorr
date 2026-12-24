@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 472 224" width="472" height="224" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 472 244" width="472" height="244" role="img">
   <defs>
     <clipPath id="cp-proj-billionbuilt-light">
-      <rect x="8" y="8" width="456" height="208" rx="20" ry="20"/>
+      <rect x="8" y="8" width="456" height="228" rx="20" ry="20"/>
     </clipPath>
-    <linearGradient id="bg-proj-billionbuilt-light" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f1f5fc"/><stop offset="50%" stop-color="#e7effc"/><stop offset="100%" stop-color="#f2ecfe"/></linearGradient>
-    <linearGradient id="gl-proj-billionbuilt-light" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.82"/><stop offset="45%" stop-color="#f8fafc" stop-opacity="0.44"/><stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.58"/></linearGradient>
-    <linearGradient id="sb-proj-billionbuilt-light" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.80"/><stop offset="100%" stop-color="#f8fafc" stop-opacity="0.46"/></linearGradient>
-    <linearGradient id="bd-proj-billionbuilt-light" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/><stop offset="30%" stop-color="#b48a3e" stop-opacity="0.30"/><stop offset="68%" stop-color="#0284c7" stop-opacity="0.32"/><stop offset="100%" stop-color="#7c3aed" stop-opacity="0.36"/></linearGradient>
-    <linearGradient id="rm-proj-billionbuilt-light" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/><stop offset="35%" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0.16"/></linearGradient>
-    <radialGradient id="o1-proj-billionbuilt-light" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.250"/><stop offset="28%" stop-color="#38bdf8" stop-opacity="0.155"/><stop offset="56%" stop-color="#38bdf8" stop-opacity="0.062"/><stop offset="82%" stop-color="#38bdf8" stop-opacity="0.015"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
-    <radialGradient id="o2-proj-billionbuilt-light" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#a78bfa" stop-opacity="0.220"/><stop offset="28%" stop-color="#a78bfa" stop-opacity="0.136"/><stop offset="56%" stop-color="#a78bfa" stop-opacity="0.055"/><stop offset="82%" stop-color="#a78bfa" stop-opacity="0.013"/><stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
-    <radialGradient id="o3-proj-billionbuilt-light" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#f5d08a" stop-opacity="0.240"/><stop offset="28%" stop-color="#f5d08a" stop-opacity="0.149"/><stop offset="56%" stop-color="#f5d08a" stop-opacity="0.060"/><stop offset="82%" stop-color="#f5d08a" stop-opacity="0.014"/><stop offset="100%" stop-color="#f5d08a" stop-opacity="0"/></radialGradient>
-    <radialGradient id="o4-proj-billionbuilt-light" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.180"/><stop offset="28%" stop-color="#2dd4bf" stop-opacity="0.112"/><stop offset="56%" stop-color="#2dd4bf" stop-opacity="0.045"/><stop offset="82%" stop-color="#2dd4bf" stop-opacity="0.011"/><stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
-    <pattern id="mesh-proj-billionbuilt-light" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="0.9" fill="#334155" fill-opacity="0.06"/></pattern>
+    <linearGradient id="bg-proj-billionbuilt-light" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f2f6fd"/><stop offset="50%" stop-color="#e8f0fc"/><stop offset="100%" stop-color="#f3ecfe"/></linearGradient>
+    <linearGradient id="gl-proj-billionbuilt-light" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/><stop offset="45%" stop-color="#f8fafc" stop-opacity="0.38"/><stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.50"/></linearGradient>
+    <linearGradient id="sb-proj-billionbuilt-light" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.88"/><stop offset="100%" stop-color="#f1f5f9" stop-opacity="0.62"/></linearGradient>
+    <linearGradient id="bd-proj-billionbuilt-light" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/><stop offset="28%" stop-color="#b48a3e" stop-opacity="0.34"/><stop offset="65%" stop-color="#0284c7" stop-opacity="0.34"/><stop offset="100%" stop-color="#7c3aed" stop-opacity="0.38"/></linearGradient>
+    <linearGradient id="rm-proj-billionbuilt-light" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/><stop offset="35%" stop-color="#ffffff" stop-opacity="0.58"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0.18"/></linearGradient>
+    <radialGradient id="o1-proj-billionbuilt-light" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.240"/><stop offset="30%" stop-color="#38bdf8" stop-opacity="0.144"/><stop offset="60%" stop-color="#38bdf8" stop-opacity="0.053"/><stop offset="85%" stop-color="#38bdf8" stop-opacity="0.012"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o2-proj-billionbuilt-light" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#a78bfa" stop-opacity="0.220"/><stop offset="30%" stop-color="#a78bfa" stop-opacity="0.132"/><stop offset="60%" stop-color="#a78bfa" stop-opacity="0.048"/><stop offset="85%" stop-color="#a78bfa" stop-opacity="0.011"/><stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o3-proj-billionbuilt-light" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#f5d08a" stop-opacity="0.240"/><stop offset="30%" stop-color="#f5d08a" stop-opacity="0.144"/><stop offset="60%" stop-color="#f5d08a" stop-opacity="0.053"/><stop offset="85%" stop-color="#f5d08a" stop-opacity="0.012"/><stop offset="100%" stop-color="#f5d08a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o4-proj-billionbuilt-light" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.180"/><stop offset="30%" stop-color="#2dd4bf" stop-opacity="0.108"/><stop offset="60%" stop-color="#2dd4bf" stop-opacity="0.040"/><stop offset="85%" stop-color="#2dd4bf" stop-opacity="0.009"/><stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+    <pattern id="bp-proj-billionbuilt-light" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M 28 0 L 0 0 0 28" fill="none" stroke="#475569" stroke-opacity="0.08" stroke-width="0.6"/><circle cx="0" cy="0" r="0.85" fill="#475569" fill-opacity="0.120"/></pattern>
     <style>
       @keyframes da-proj-billionbuilt-light {
         0%   { transform: translate(0px, 0px) scale(1); }
-        100% { transform: translate(25px, 15px) scale(1.10); }
+        100% { transform: translate(23px, 14px) scale(1.10); }
       }
       @keyframes db-proj-billionbuilt-light {
         0%   { transform: translate(0px, 0px) scale(1); }
-        100% { transform: translate(-28px, -13px) scale(1.08); }
+        100% { transform: translate(-25px, -12px) scale(1.08); }
       }
       @keyframes bp-proj-billionbuilt-light {
         0%   { stroke-opacity: 0.72; }
@@ -29,38 +29,54 @@
       .o1-proj-billionbuilt-light { animation: da-proj-billionbuilt-light 11s ease-in-out infinite alternate; }
       .o2-proj-billionbuilt-light { animation: db-proj-billionbuilt-light 13s ease-in-out infinite alternate; }
       .gc-proj-billionbuilt-light { animation: bp-proj-billionbuilt-light 6.5s ease-in-out infinite alternate; }
+        @keyframes gw-proj-billionbuilt-light { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.25; } }
+        .gw-proj-billionbuilt-light { animation: gw-proj-billionbuilt-light 3.2s ease-in-out infinite; }
+        .gdot-proj-billionbuilt-light { animation: gw-proj-billionbuilt-light 1.8s ease-in-out infinite; }
     </style>
   </defs>
 
-  <rect x="9" y="12" width="454" height="208" rx="20" ry="20" fill="#1e293b" opacity="0.10"/>
-  <rect x="8" y="8" width="456" height="208" rx="20" ry="20" fill="url(#bg-proj-billionbuilt-light)"/>
+  <rect x="9" y="12" width="454" height="228" rx="20" ry="20" fill="#1e293b" opacity="0.10"/>
+  <rect x="8" y="8" width="456" height="228" rx="20" ry="20" fill="url(#bg-proj-billionbuilt-light)"/>
 
   <g clip-path="url(#cp-proj-billionbuilt-light)">
-    <circle class="o1-proj-billionbuilt-light" cx="75" cy="53" r="141" fill="url(#o1-proj-billionbuilt-light)"/>
-    <circle class="o2-proj-billionbuilt-light" cx="401" cy="170" r="161" fill="url(#o2-proj-billionbuilt-light)"/>
-    <circle cx="236" cy="17" r="122" fill="url(#o3-proj-billionbuilt-light)"/>
-    <circle cx="212" cy="215" r="132" fill="url(#o4-proj-billionbuilt-light)"/>
-    <rect x="8" y="8" width="456" height="208" fill="url(#mesh-proj-billionbuilt-light)"/>
-    <rect class="gc-proj-billionbuilt-light" x="8" y="8" width="456" height="208" rx="20" ry="20" fill="url(#gl-proj-billionbuilt-light)" stroke="url(#bd-proj-billionbuilt-light)" stroke-width="1.35"/>
-    <rect x="9.5" y="9.5" width="453" height="205" rx="18.5" ry="18.5" fill="none" stroke="url(#rm-proj-billionbuilt-light)" stroke-width="0.9"/>
+    <circle class="o1-proj-billionbuilt-light" cx="75" cy="58" r="141" fill="url(#o1-proj-billionbuilt-light)"/>
+    <circle class="o2-proj-billionbuilt-light" cx="401" cy="180" r="165" fill="url(#o2-proj-billionbuilt-light)"/>
+    <circle cx="236" cy="24" r="122" fill="url(#o3-proj-billionbuilt-light)"/>
+    <circle cx="226" cy="229" r="135" fill="url(#o4-proj-billionbuilt-light)"/>
+    <rect x="8" y="8" width="456" height="228" fill="url(#bp-proj-billionbuilt-light)"/>
+    <rect x="8" y="8" width="456" height="228" rx="20" ry="20" fill="url(#gl-proj-billionbuilt-light)"/>
     
-        <rect x="8" y="8" width="456" height="58" fill="rgba(255,255,255,0.42)"/>
-        <line x1="8" y1="66" x2="464" y2="66" stroke="rgba(15,23,42,0.10)" stroke-width="1"/>
-        <g transform="translate(32, 28)" stroke="#9a6f1c" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M2 2.5A1.5 1.5 0 0 1 3.5 1h9A1.5 1.5 0 0 1 14 2.5v11a.5.5 0 0 1-.8.4L8 10.6l-5.2 3.3a.5.5 0 0 1-.8-.4z"/>
+        <rect x="8" y="8" width="456" height="62" fill="rgba(255,255,255,0.64)"/>
+        <line x1="8" y1="70" x2="464" y2="70" stroke="rgba(15,23,42,0.10)" stroke-width="1"/>
+        <rect x="8" y="20" width="3.5" height="38" rx="1.75" fill="#9a6f1c"/>
+        <g transform="translate(28, 28)" stroke="#9a6f1c" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 14V5l5-3 5 3v9"/><line x1="5" y1="7" x2="9" y2="7"/><line x1="5" y1="10" x2="9" y2="10"/>
         </g>
-        <text x="56" y="42.5" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18.2" font-weight="700" fill="#0f172a">BillionBuilt</text>
-        <circle cx="432" cy="36.5" r="4" fill="#9a6f1c" fill-opacity="0.72"/>
-        <rect x="8" y="20" width="3.5" height="34" rx="1.75" fill="#9a6f1c"/>
-        <text x="32" y="98.0" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#334155">Native Android AI personal wealth-management &amp; expense-tracking</text>
-    <text x="32" y="117.5" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#334155">app featuring dark-mode glassmorphic dashboards and automated</text>
-    <text x="32" y="137.0" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#334155">financial reporting.</text>
-        <line x1="32" y1="160" x2="440" y2="160" stroke="rgba(15,23,42,0.10)" stroke-width="0.9" stroke-dasharray="3,4"/>
-        <rect x="32.0" y="174.0" width="65.0" height="24" rx="12" ry="12" fill="rgba(255,255,255,0.82)" stroke="rgba(56,189,248,0.34)" stroke-width="0.95"/><circle cx="43.5" cy="186.0" r="3.1" fill="#a78bfa"/><text x="51.5" y="189.6" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.3" font-weight="500" fill="#1e293b">Kotlin</text>
-    <rect x="103.0" y="174.0" width="122.0" height="24" rx="12" ry="12" fill="rgba(255,255,255,0.82)" stroke="rgba(56,189,248,0.34)" stroke-width="0.95"/><circle cx="114.5" cy="186.0" r="3.1" fill="#60a5fa"/><text x="122.5" y="189.6" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.3" font-weight="500" fill="#1e293b">Jetpack Compose</text>
-    <rect x="231.0" y="174.0" width="77.7" height="24" rx="12" ry="12" fill="rgba(255,255,255,0.82)" stroke="rgba(56,189,248,0.34)" stroke-width="0.95"/><circle cx="242.5" cy="186.0" r="3.1" fill="#f59e0b"/><text x="250.5" y="189.6" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.3" font-weight="500" fill="#1e293b">Firebase</text>
-    <rect x="314.7" y="174.0" width="65.0" height="24" rx="12" ry="12" fill="rgba(255,255,255,0.82)" stroke="rgba(56,189,248,0.34)" stroke-width="0.95"/><circle cx="326.2" cy="186.0" r="3.1" fill="#38bdf8"/><text x="334.2" y="189.6" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.3" font-weight="500" fill="#1e293b">Python</text>
+        <text x="52" y="44" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'Lato', 'Noto Sans', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18.2" font-weight="700" fill="#0f172a">BillionBuilt</text>
+        
+        <text x="440" y="40.5" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9.4" font-weight="600" letter-spacing="0.6" fill="#9a6f1c" fill-opacity="0.92">TOWER 03</text>
+        
+        <g transform="translate(384, 78)" opacity="0.72">
+          <polygon points="18,76 18,16 35,4 52,16 52,76" fill="#b4cce9" stroke="#9a6f1c" stroke-opacity="0.78" stroke-width="1"/>
+          <line x1="35" y1="4" x2="35" y2="76" stroke="#9a6f1c" stroke-opacity="0.32" stroke-width="0.8"/>
+          <rect class="gw-proj-billionbuilt-light" x="22" y="24" width="9" height="4" rx="0.8" fill="#9a6f1c" fill-opacity="0.88"/>
+          <rect x="39" y="34" width="9" height="4" rx="0.8" fill="#0284c7" fill-opacity="0.65"/>
+          <rect class="gw-proj-billionbuilt-light" x="22" y="44" width="9" height="4" rx="0.8" fill="#9a6f1c" fill-opacity="0.76"/>
+          <rect x="39" y="54" width="9" height="4" rx="0.8" fill="#9a6f1c" fill-opacity="0.58"/>
+          <polyline points="4,66 20,56 36,46 52,26 66,14" fill="none" stroke="#9a6f1c" stroke-width="1.35" stroke-linecap="round"/>
+          <circle class="gdot-proj-billionbuilt-light" cx="66" cy="14" r="2.7" fill="#9a6f1c"/>
+        </g>
+        <text x="28" y="102" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'Lato', 'Noto Sans', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.6" fill="#334155">Native Android AI personal wealth-management &amp;</text>
+    <text x="28" y="121" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'Lato', 'Noto Sans', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.6" fill="#334155">expense-tracking app featuring dark-mode glassmorphic</text>
+    <text x="28" y="140" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'Lato', 'Noto Sans', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.6" fill="#334155">dashboards and automated financial reporting.</text>
+        <line x1="28" y1="181" x2="444" y2="181" stroke="rgba(15,23,42,0.10)" stroke-width="0.9" stroke-dasharray="3,4"/>
+        <rect x="28.0" y="196.0" width="64.9" height="24" rx="12" ry="12" fill="rgba(255,255,255,0.88)" stroke="rgba(2,132,199,0.28)" stroke-width="0.95"/><circle cx="39.5" cy="208.0" r="3.1" fill="#a78bfa"/><text x="47.5" y="211.6" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#0f172a">Kotlin</text>
+    <rect x="98.9" y="196.0" width="121.9" height="24" rx="12" ry="12" fill="rgba(255,255,255,0.88)" stroke="rgba(2,132,199,0.28)" stroke-width="0.95"/><circle cx="110.4" cy="208.0" r="3.1" fill="#60a5fa"/><text x="118.4" y="211.6" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#0f172a">Jetpack Compose</text>
+    <rect x="226.8" y="196.0" width="77.6" height="24" rx="12" ry="12" fill="rgba(255,255,255,0.88)" stroke="rgba(2,132,199,0.28)" stroke-width="0.95"/><circle cx="238.3" cy="208.0" r="3.1" fill="#f59e0b"/><text x="246.3" y="211.6" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#0f172a">Firebase</text>
+    <rect x="310.4" y="196.0" width="64.9" height="24" rx="12" ry="12" fill="rgba(255,255,255,0.88)" stroke="rgba(2,132,199,0.28)" stroke-width="0.95"/><circle cx="321.9" cy="208.0" r="3.1" fill="#38bdf8"/><text x="329.9" y="211.6" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#0f172a">Python</text>
         
     
+    <rect class="gc-proj-billionbuilt-light" x="8" y="8" width="456" height="228" rx="20" ry="20" fill="none" stroke="url(#bd-proj-billionbuilt-light)" stroke-width="1.35" pointer-events="none"/>
+    <rect x="9.5" y="9.5" width="453" height="225" rx="18.5" ry="18.5" fill="none" stroke="url(#rm-proj-billionbuilt-light)" stroke-width="0.9" pointer-events="none"/>
   </g>
 </svg>
