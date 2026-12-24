@@ -41,13 +41,13 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       # Step 3: Enhance SVGs with glassmorphic frosted card, drifting orbs & light sheen
+      # Step 3: Enhance SVGs with glassmorphic frosted card, drifting orbs & light sheen
       - name: Apply Glassmorphic & Translucent SVG Animations
         run: |
+          sudo chown -R "$(id -u):$(id -g)" dist
+          chmod -R u+rwX dist
           python3 - <<'EOF'
-          import pathlib
-          import re
-          import xml.etree.ElementTree as ET
-
+          # ... keep the rest of the Python script exactly the same
           def enhance_svg(svg_path: pathlib.Path, mode: str) -> None:
               svg_text = svg_path.read_text(encoding="utf-8")
               m_vb = re.search(r'viewBox="([^"]+)"', svg_text)
