@@ -28,7 +28,7 @@ jobs:
         with:
           persist-credentials: true
 
-      # Step 2: Generate base SVGs & GIF (vibrant palettes + GIF background)
+      # Step 2: Generate base SVGs & GIF
       - name: Generate GitHub Contributions Snake Animations
         uses: Platane/snk@v3
         with:
@@ -40,14 +40,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      # Step 3: Enhance SVGs with glassmorphic frosted card, drifting orbs & light sheen
-      # Step 3: Enhance SVGs with glassmorphic frosted card, drifting orbs & light sheen
+      # Step 3: Reclaim ownership from Docker root & apply glassmorphic SVG animations
       - name: Apply Glassmorphic & Translucent SVG Animations
         run: |
           sudo chown -R "$(id -u):$(id -g)" dist
           chmod -R u+rwX dist
           python3 - <<'EOF'
-          # ... keep the rest of the Python script exactly the same
+          import pathlib
+          import re
+          import xml.etree.ElementTree as ET
+
           def enhance_svg(svg_path: pathlib.Path, mode: str) -> None:
               svg_text = svg_path.read_text(encoding="utf-8")
               m_vb = re.search(r'viewBox="([^"]+)"', svg_text)
@@ -234,7 +236,7 @@ jobs:
           TMP_DIST="$(mktemp -d)"
           cp -r dist/. "$TMP_DIST/"
 
-          git checkout --orphan output
+          git checkout --orphan deploy-output
           git rm -rf . >/dev/null 2>&1 || true
           find . -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
           cp -r "$TMP_DIST/." .
@@ -243,4 +245,4 @@ jobs:
 
           git add -A
           git commit -m "Update glassmorphic snake animation [skip ci]"
-          git push --force origin output
+          git push --force origin HEAD:output
