@@ -1,182 +1,108 @@
 <div align="center">
-
-<!-- ══════════════════════════════════════════════════════════════════ -->
-<!-- 00 / IDENTITY & DIRECT LINKS                                       -->
-<!-- ══════════════════════════════════════════════════════════════════ -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/hero.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/hero.svg" />
-  <img alt="Vedant Chadha — Backend systems, local-first AI workflows, and containerized infrastructure" src="./assets/dark/hero.svg" width="100%" />
-</picture>
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2600&pause=1400&color=E6C888&center=true&vCenter=true&width=640&height=28&lines=Building+bottom-up+before+reaching+for+wrappers;FastAPI+%C2%B7+Docker+%C2%B7+LangGraph+%C2%B7+Kotlin;Open+to+backend%2C+API%2C+and+applied+AI+roles" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2600&pause=1400&color=8F6B32&center=true&vCenter=true&width=640&height=28&lines=Building+bottom-up+before+reaching+for+wrappers;FastAPI+%C2%B7+Docker+%C2%B7+LangGraph+%C2%B7+Kotlin;Open+to+backend%2C+API%2C+and+applied+AI+roles" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2600&pause=1400&color=E6C888&center=true&vCenter=true&width=640&height=28&lines=Building+bottom-up+before+reaching+for+wrappers;FastAPI+%C2%B7+Docker+%C2%B7+LangGraph+%C2%B7+Kotlin;Open+to+backend%2C+API%2C+and+applied+AI+roles" alt="Rotating engineering focus tagline" />
-</picture>
-
-<br />
-
-<a href="https://linkedin.com/in/YOUR-HANDLE"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/btn-linkedin.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/btn-linkedin.svg" /><img alt="LinkedIn" src="./assets/dark/btn-linkedin.svg" height="48" /></picture></a>&nbsp;&nbsp;
-<a href="mailto:YOUR-EMAIL@example.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/btn-email.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/btn-email.svg" /><img alt="Email" src="./assets/dark/btn-email.svg" height="48" /></picture></a>&nbsp;&nbsp;
-<a href="https://YOUR-PORTFOLIO.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/btn-portfolio.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/btn-portfolio.svg" /><img alt="Portfolio" src="./assets/dark/btn-portfolio.svg" height="48" /></picture></a>
-
-<br /><br />
-<img src="./assets/shared/divider.svg" width="100%" alt="" />
-<br /><br />
-
-<!-- ══════════════════════════════════════════════════════════════════ -->
-<!-- 01 / PROFILE & FOCUS                                               -->
-<!-- ══════════════════════════════════════════════════════════════════ -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/profile.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/profile.svg" />
-  <img alt="01 Profile and Focus — Building Hyrexa AI and BillionBuilt, Weekly Research Papers on alphaXiv, Pop!_OS Linux" src="./assets/dark/profile.svg" width="100%" />
-</picture>
-
-<br /><br />
-<img src="./assets/shared/divider.svg" width="100%" alt="" />
-<br /><br />
-
-<!-- ══════════════════════════════════════════════════════════════════ -->
-<!-- 02 / SELECTED SYSTEMS & PROJECTS                                   -->
-<!-- ══════════════════════════════════════════════════════════════════ -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/header-projects.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/header-projects.svg" />
-  <img alt="02 Selected Systems & Projects" src="./assets/dark/header-projects.svg" width="100%" />
-</picture>
-
-<br />
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/AiDisUpTorr/ScaleX">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/card-scalex.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/light/card-scalex.svg" />
-          <img alt="01 ScaleX — Dockerized autoscaling and load-balancing simulator" src="./assets/dark/card-scalex.svg" width="100%" />
-        </picture>
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <!-- Wrap in <a href="https://github.com/AiDisUpTorr/..."> once public -->
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/card-proco.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/light/card-proco.svg" />
-        <img alt="02 Proco.ai — Local agentic prompt-optimization pipeline" src="./assets/dark/card-proco.svg" width="100%" />
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/card-billionbuilt.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/light/card-billionbuilt.svg" />
-        <img alt="03 BillionBuilt — Native Android personal wealth and expense app" src="./assets/dark/card-billionbuilt.svg" width="100%" />
-      </picture>
-    </td>
-    <td width="50%" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/card-tokenizer.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/light/card-tokenizer.svg" />
-        <img alt="04 LLM Tokenizer — From-scratch Python encoder/decoder" src="./assets/dark/card-tokenizer.svg" width="100%" />
-      </picture>
-    </td>
-  </tr>
-</table>
-
-<br />
-<img src="./assets/shared/divider.svg" width="100%" alt="" />
-<br /><br />
-
-<!-- ══════════════════════════════════════════════════════════════════ -->
-<!-- 03 / TECHNICAL STACK (CORE VS. EXPLORING)                          -->
-<!-- ══════════════════════════════════════════════════════════════════ -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/stack.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/stack.svg" />
-  <img alt="03 Technical Stack — Core Production vs Working and Exploring" src="./assets/dark/stack.svg" width="100%" />
-</picture>
-
-<br /><br />
-
-<sub><b>CORE</b></sub><br />
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,fastapi,flask,docker,nginx,postgres,redis,kotlin,firebase&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,fastapi,flask,docker,nginx,postgres,redis,kotlin,firebase&theme=light" />
-  <img alt="Core stack icons" src="https://skillicons.dev/icons?i=python,fastapi,flask,docker,nginx,postgres,redis,kotlin,firebase&theme=dark" />
-</picture>
-
-<br /><br />
-
-<sub><b>EXPLORING &amp; TOOLING</b></sub><br />
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,rust,mongodb,kubernetes,aws,jenkins,pytorch,linux,neovim&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,rust,mongodb,kubernetes,aws,jenkins,pytorch,linux,neovim&theme=light" />
-  <img alt="Exploring and tooling icons" src="https://skillicons.dev/icons?i=go,rust,mongodb,kubernetes,aws,jenkins,pytorch,linux,neovim&theme=dark" />
-</picture>
-
-<br /><br />
-<img src="./assets/shared/divider.svg" width="100%" alt="" />
-<br /><br />
-
-<!-- ══════════════════════════════════════════════════════════════════ -->
-<!-- 04 / GITHUB ACTIVITY                                               -->
-<!-- ══════════════════════════════════════════════════════════════════ -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/header-activity.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/header-activity.svg" />
-  <img alt="04 GitHub Activity" src="./assets/dark/header-activity.svg" width="100%" />
-</picture>
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=AiDisUpTorr&show_icons=true&border_radius=18&hide_border=false&bg_color=135,090c12,0f1522,191314&title_color=e6c888&icon_color=d8c5a2&text_color=cbd5e1&border_color=3b4454" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=AiDisUpTorr&show_icons=true&border_radius=18&hide_border=false&bg_color=135,f4f6fa,ebf0f7,f6f1ea&title_color=8f6b32&icon_color=6b522a&text_color=334155&border_color=cbd5e1" />
-  <img height="162" src="https://github-stats-extended.vercel.app/api?username=AiDisUpTorr&show_icons=true&border_radius=18&hide_border=false&bg_color=135,090c12,0f1522,191314&title_color=e6c888&icon_color=d8c5a2&text_color=cbd5e1&border_color=3b4454" alt="GitHub Stats" />
-</picture>&nbsp;&nbsp;
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=AiDisUpTorr&layout=compact&border_radius=18&hide_border=false&bg_color=135,090c12,0f1522,191314&title_color=e6c888&text_color=cbd5e1&border_color=3b4454" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=AiDisUpTorr&layout=compact&border_radius=18&hide_border=false&bg_color=135,f4f6fa,ebf0f7,f6f1ea&title_color=8f6b32&text_color=334155&border_color=cbd5e1" />
-  <img height="162" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AiDisUpTorr&layout=compact&border_radius=18&hide_border=false&bg_color=135,090c12,0f1522,191314&title_color=e6c888&text_color=cbd5e1&border_color=3b4454" alt="Top Languages" />
-</picture>
-
-<br /><br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AiDisUpTorr/AiDisUpTorr/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AiDisUpTorr/AiDisUpTorr/output/github-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/AiDisUpTorr/AiDisUpTorr/output/github-snake-dark.svg" width="100%" />
-</picture>
-
-<br />
-<img src="./assets/shared/divider.svg" width="100%" alt="" />
-<sub>AiDisUpTorr · Vedant Chadha · Open to backend, API, and applied AI roles</sub>
-
+<img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
+<h1>Vedant Chadha</h1>
+<p><b>I am a person dedicated to building System that are enough progressive to solve your problem in real-time. I feel softwares are a virtuo to humanity</b></p>
+<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Python%20%C2%B7%20Jupyter%20Notebook%20%C2%B7%20TypeScript%20%C2%B7%20HTML" alt="" /></a></p>
+<p><a href="https://github.com/aidisuptorr"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
+<p><img src="https://komarev.com/ghpvc/?username=aidisuptorr&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/aidisuptorr?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/aidisuptorr?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
 </div>
 
-<details>
-<summary><sub>Accessible &amp; Searchable Text Summary</sub></summary>
+## About
 
-### 01 · Profile & Focus
-Final-year B.Tech student with prior LLM internship experience. I build bottom-up before reaching for abstractions—implementing tokenizers in pure Python, simulating load balancers with Nginx and Docker, and modeling clean LLD seams.
-- **Building:** Hyrexa AI (proof-of-work hiring workflow) and BillionBuilt (native Android fintech)
-- **Reading:** Weekly interpretability and distributed systems papers on alphaXiv
-- **Environment:** Pop!_OS 24.04 Linux · Neovim / Cursor / Antigravity · `uv` & `ruff`
+<table>
+<tbody>
+<tr><td align="left"><b>Core stack</b></td><td align="left">Python · Jupyter Notebook · TypeScript · HTML · CSS · JavaScript</td></tr>
+<tr><td align="left"><b>On GitHub</b></td><td align="left">10 repositories · 0 stars · 60 contributions this year</td></tr>
+</tbody>
+</table>
 
-### 02 · Selected Systems & Projects
-- **[ScaleX](https://github.com/AiDisUpTorr/ScaleX):** Dockerized autoscaling & load-balancing simulator modeling routing and resilience under traffic. (`Python` `Flask` `Nginx` `Docker`)
-- **Proco.ai:** Local agentic prompt-optimization pipeline with structured reasoning and zero cloud lock-in. (`LangGraph` `Ollama` `SQLite`)
-- **BillionBuilt:** Native Android personal wealth & expense app with dark-mode glass UI and spending reports. (`Kotlin` `Compose` `Firebase`)
-- **LLM Tokenizer:** From-scratch Python encoder/decoder built to dissect subword preprocessing internals. (`Python` `Tokenization`)
+## Featured projects
 
-### 03 · Technical Stack
-- **Core Production:** Python, FastAPI, Flask, Docker, Nginx, PostgreSQL, Redis, LangGraph, Ollama, Kotlin, Jetpack Compose, Firebase
-- **Working & Exploring:** Go, Rust, MongoDB, Kubernetes, AWS Bedrock, Jenkins, PyTorch
+### <a href="https://github.com/AiDisUpTorr/Finamo">Finamo</a>
 
-</details>
+It's an Mind Your Own Business tracker app for the user build using the Agentic AI to access better Workflow and Automation
+
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">TypeScript</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/AiDisUpTorr/Finamo">Finamo</a></td></tr>
+</tbody>
+</table>
+
+### <a href="https://github.com/AiDisUpTorr/AiDisUpTorr">AiDisUpTorr</a>
+
+<table>
+<tbody>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/AiDisUpTorr/AiDisUpTorr">AiDisUpTorr</a></td></tr>
+</tbody>
+</table>
+
+### <a href="https://github.com/AiDisUpTorr/ScaleX">ScaleX</a>
+
+Cloud Autoscaling &amp;&amp; Load Balancer Simulation
+
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">Python</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/AiDisUpTorr/ScaleX">ScaleX</a></td></tr>
+</tbody>
+</table>
+
+### <a href="https://github.com/AiDisUpTorr/VisionFlow._AI">VisionFlow._AI</a>
+
+The Platform is about Make Visual Enhancement of the images in the particular images which makes a better sense with Modern UI showing smart features with better visual graphics embedded in animations that makes it feel ecstasy and spacious to the user
+
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">Python</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/AiDisUpTorr/VisionFlow._AI">VisionFlow._AI</a></td></tr>
+</tbody>
+</table>
+
+## Skills
+
+### Languages
+
+<p><img src="https://skillicons.dev/icons?i=python,typescript,javascript&theme=dark&perline=12" alt="Python, TypeScript, JavaScript" /></p>
+
+### Frontend
+
+<p><img src="https://skillicons.dev/icons?i=html,css&theme=dark&perline=12" alt="HTML, CSS" /></p>
+
+### Cloud, DevOps &amp; Tooling
+
+<p><img src="https://skillicons.dev/icons?i=docker&theme=dark&perline=12" alt="Dockerfile" /></p>
+
+### AI &amp; ML
+
+<p><img src="https://skillicons.dev/icons?i=jupyter&theme=dark&perline=12" alt="Jupyter Notebook" /></p>
+
+### Also
+
+<kbd>Cython</kbd>
+
+## GitHub activity
+
+<table>
+<thead><tr><th align="right">Contributions (last year)</th><th align="right">Current streak</th><th align="right">Longest streak</th><th align="right">Stars</th><th align="right">Repositories</th></tr></thead>
+<tbody>
+<tr><td align="right">60</td><td align="right">2 days</td><td align="right">3 days</td><td align="right">0</td><td align="right">10</td></tr>
+</tbody>
+</table>
+
+<sub>Top languages</sub><br />
+<b>Python</b> 93% &nbsp;·&nbsp; <b>Jupyter Notebook</b> 4%
+
+## Contact
+
+<a href="https://github.com/aidisuptorr">GitHub</a>
+
+<img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
+
+<sub>Résumé README · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aidisuptorr">GitSkins</a></sub>
